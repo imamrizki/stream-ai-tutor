@@ -1,4 +1,5 @@
 # Whiteboard AI Tutor
+<div align="center"><a href="https://www.producthunt.com/products/lynote-ai-study-agent?launch=lynote-ai-study-agent" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=123456&theme=light" alt="Featured on Product Hunt" width="250" height="55"/></a></div>
 
 **An open-source AI tutor that teaches on a whiteboard — and a benchmark of which LLM does it best.**
 
