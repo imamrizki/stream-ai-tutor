@@ -11,6 +11,8 @@ import os
 import re
 import sys
 
+import live_proxy
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SAVE_BASE = os.path.join(ROOT, "results")
 
@@ -24,6 +26,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         super().end_headers()
 
     def do_POST(self):
+        if self.path == "/api/stream":
+            live_proxy.handle(self)
+            return
         if not self.path.startswith("/save/"):
             self.send_error(404)
             return
